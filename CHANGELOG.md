@@ -9,3 +9,4 @@
 - Milestone 35: Voter eligibility and registration guide verified
 - Milestone 36: Voter ID and required documents checklist verified
 - Milestone 37: Election info, voting process, and polling station search verified
+- Milestone 38: Notifications, global search, and English/Tamil localization verified
