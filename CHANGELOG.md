@@ -5,3 +5,4 @@
 - Milestone 31: Onboarding flow and persistence verified
 - Milestone 32: Authentication and email verification flow verified
 - Milestone 33: Home dashboard and bottom navigation verified
+- Milestone 34: User profile and preferences verified
