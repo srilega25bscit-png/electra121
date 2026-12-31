@@ -6,3 +6,4 @@
 - Milestone 32: Authentication and email verification flow verified
 - Milestone 33: Home dashboard and bottom navigation verified
 - Milestone 34: User profile and preferences verified
+- Milestone 35: Voter eligibility and registration guide verified
