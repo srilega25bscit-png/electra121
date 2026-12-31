@@ -11,3 +11,4 @@
 - Milestone 37: Election info, voting process, and polling station search verified
 - Milestone 38: Notifications, global search, and English/Tamil localization verified
 - Milestone 39: FAQs, educational awareness, quiz, and bookmarks verified
+- Milestone 40: Admin dashboard, SQLite database, tests, and v1.0.0+2 release verified
