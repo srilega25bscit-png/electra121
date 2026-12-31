@@ -7,7 +7,7 @@
 
 ## 2. Application ID
 ```text
-com.example.rainwater_calculator
+com.electra.app
 ```
 *(Defined in `greatest/Source-Code/android/app/build.gradle.kts`. Version: `1.0.0+2`)*
 
